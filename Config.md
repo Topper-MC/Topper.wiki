@@ -1,0 +1,71 @@
+# config.yml
+> The main config of the plugin, which manages the `Top Holder` & other settings
+```yaml
+# This is where you add placeholders that the plugin will listen for values to store in the leaderboard
+# Note that the placeholder should have its final value as a number (or else the leaderboard won't update)
+# 
+# You can add by adding to the section with the format "<name>: <placeholder>"
+# This creates a new "Top Holder" with the name "<name>" and the placeholder "<placeholder>"
+# 
+# For example, If you want to create two new leaderboards
+# - "player_x" listens to the placeholder "%player_x%"
+# - "player_y" listens to the placeholder "%player_y%"
+# Here is how it's set
+# placeholders:
+#   player_x: '%player_x%'
+#   player_y: '%player_y%'
+placeholders: {}
+
+# The formatters to display the value in the leaderboard
+formatters: {}
+
+# The type of storage the plugin will use to store the value
+# Available: YAML, SQLITE, MYSQL
+storage-type: yaml
+
+# The default display name if the player is not found in the leaderboard
+null-display-name: '---'
+
+# The default display value if the player is not found in the leaderboard
+null-display-value: '---'
+
+# Should the plugin load all 
+load-all-offline-players: false
+
+# Settings for the plugin's tasks
+task:
+  # Settings for the save task
+  save:
+    # How many entries (unique ids / players) will be saved in a single call ?
+    entry-per-tick: 10
+    # The delay between each calls
+    delay: 0
+  update:
+    # How many entries (unique ids / players) will be updated in a single call ?
+    entry-per-tick: 10
+    # The delay between each calls
+    delay: 0
+```
+
+# messages.yml
+> Contain the messages the plugin used. You can change them to your language
+
+# database.yml
+> Contain the required settings for the connection to the SQL database
+
+# sign.yml
+> Store the locations of the `Top Signs` (Signs that show the top players) and a setting on how the signs show the players
+```yaml
+# The lines of the top signs
+sign-lines:
+- '&6&m               '
+- '&b#{index} &a{name}'
+- '&a{value} {suffix}'
+- '&6&m               '
+
+# The locations of the top signs
+sign-entries: []
+```
+
+# skull.yml
+> Store the locations of the `Top Skulls` (Skulls that show the top players)
