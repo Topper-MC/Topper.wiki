@@ -17,6 +17,19 @@
 placeholders: {}
 
 # The formatters to display the value in the leaderboard
+# This modifies how the value is shown in the leaderboard provided by the Top Holder
+# You have to specify the Top Holder's name and formatting settings for it
+# But you don't need to set all options, just use some necessary ones
+# Format:
+# formatters:
+#   player_x: # The Top Holder's name
+#     display-name: "Player X" # The display name of the leaderboard
+#     prefix: "X " # The prefix before the value
+#     suffix: " pt" # The suffix after the value
+#     fraction-digits: 2 # How many digits after the decimal separator will be shown
+#     decimal-separator: "." # The decimal separator between the integer part and the fractional part of the value
+#     group-separator: "," # The separator between each three digits of the integer part
+#     show-group-separator: false # Should the group separator be shown in the formatted value
 formatters: {}
 
 # The type of storage the plugin will use to store the value
