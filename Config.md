@@ -20,7 +20,7 @@ placeholders: {}
 # This modifies how the value is shown in the leaderboard provided by the Top Holder
 # You have to specify the Top Holder's name and formatting settings for it
 # But you don't need to set all options, just use some necessary ones
-# Format:
+# 
 # formatters:
 #   player_x: # The Top Holder's name
 #     display-name: "Player X" # The display name of the leaderboard
