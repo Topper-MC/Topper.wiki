@@ -7,5 +7,6 @@
 | gettop \<holder\> [from_index] [to_index] | topper.top | Get the leaderboard |
 | settopsign \<holder\> \<index\> | topper.sign | Set the target sign as a Top Sign |
 | settopskull \<holder\> \<index\> | topper.skull | Set the target skull as a Top Skull |
+| reloadtop | topper.reload | Reload the plugin |
 | | topper.sign.break | The permission to break a Top Sign |
 | | topper.skull.break | The permission to break a Top Skull |
