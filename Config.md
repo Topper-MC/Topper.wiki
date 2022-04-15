@@ -14,7 +14,7 @@
 # Here is how it's set
 # placeholders:
 #   player_x: '%player_x%'
-#   player_y: '[ONLINE] %player_y%' # add [ONLINE] before %player_x% to specify that this holder only gets the value from the placeholder when the player is online
+#   player_y: '[ONLINE] %player_y%' # add [ONLINE] before %player_y% to specify that this holder only gets the value from the placeholder when the player is online
 placeholders: {}
 
 # The formatters to display the value in the leaderboard
