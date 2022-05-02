@@ -7,14 +7,17 @@
 # You can add by adding to the section with the format "<name>: <placeholder>"
 # This creates a new "Top Holder" with the name "<name>" and the placeholder "<placeholder>"
 # You can add "[ONLINE]" before the "<placeholder>" to indicate that the holder should only get values when the player is online
+# You can add "[ASYNC]" before the "<placeholder>" to indicate that the holder should get values asynchronously
 # 
 # For example, If you want to create two new leaderboards
 # - "player_x" listens to the placeholder "%player_x%"
 # - "player_y" listens to the placeholder "%player_y%" only when the players are online
+# - "player_z" listens to the placeholder "%player_z%" only when the players are online and get values asynchronously
 # Here is how it's set
 # placeholders:
 #   player_x: '%player_x%'
 #   player_y: '[ONLINE] %player_y%' # add [ONLINE] before %player_y% to specify that this holder only gets the value from the placeholder when the player is online
+#   player_z: '[ASYNC][ONLINE] %player_z%' # add [ONLINE] before %player_z% to specify that this holder only gets the value from the placeholder when the player is online, and it should get values asynchronously
 placeholders: {}
 
 # The formatters to display the value in the leaderboard
