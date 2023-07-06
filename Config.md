@@ -71,18 +71,7 @@ task:
 > Contain the required settings for the connection to the SQL database
 
 # sign.yml
-> Store the locations of the `Top Signs` (Signs that show the top players) and a setting on how the signs show the players
-```yaml
-# The lines of the top signs
-sign-lines:
-- '&6&m               '
-- '&b#{index} &a{name}'
-- '&a{value} {suffix}'
-- '&6&m               '
-
-# The locations of the top signs
-sign-entries: []
-```
+> Store the locations of the `Top Signs` (Signs that show the top players)
 
 # skull.yml
 > Store the locations of the `Top Skulls` (Skulls that show the top players)
