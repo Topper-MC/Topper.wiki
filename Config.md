@@ -40,12 +40,6 @@ formatters: {}
 # Available: YAML, SQLITE, MYSQL
 storage-type: yaml
 
-# The default display name if the player is not found in the leaderboard
-null-display-name: '---'
-
-# The default display value if the player is not found in the leaderboard
-null-display-value: '---'
-
 # Should the plugin load all 
 load-all-offline-players: false
 
