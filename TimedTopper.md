@@ -37,8 +37,8 @@ Example: `%timedtopper_money;top_name;1%`, `%timedtopper_money;top_rank%`
 
 New `<type>` for TimedTopper:
 - `remain_time`: Display the remaining time before the reset
-  - %timedtopper_money;remain_time%: Get the remaining time in millis of the holder `money`
-  - %timedtopper_money;remain_time;HH:mm:ss% Get the formatted remaining time of the holder `money`
+  - `%timedtopper_money;remain_time%` Get the remaining time in millis of the holder `money`
+  - `%timedtopper_money;remain_time;HH:mm:ss%` Get the formatted remaining time of the holder `money`
 - `end_time`: Display the time when the leaderboard is reset
-  - %timedtopper_money;end_time%: Get the end time in millis of the holder `money`
-  - %timedtopper_money;end_time;HH:mm:ss% Get the formatted end time of the holder `money`
+  - `%timedtopper_money;end_time%` Get the end time in millis of the holder `money`
+  - `%timedtopper_money;end_time;HH:mm:ss%` Get the formatted end time of the holder `money`
